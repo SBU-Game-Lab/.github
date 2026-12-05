@@ -1,37 +1,43 @@
 # SBU Game Lab
 
-The game development lab at **Shahid Beheshti University**. This showcase brings together games made by students from the lab community. Each project links to its original repository for source code, screenshots, and contributor history.
+**Shahid Beheshti University · Game Development Lab**
+
+Explore games from the lab’s student community, from co-op adventures to experiments in Game AI.
 
 ## Selected student games
 
-### Ashenheim
-
-**Local co-op · Action-adventure**
-
-Two players explore a pixel-art fantasy world as a shield-wielding Knight and a ranged Archer. A shared camera splits when they move apart. In Level 1, pressure plates, object-placement puzzles, and keys open routes from the outdoor ruins into the castle and its boss encounter.
-
-[View Ashenheim on GitHub](https://github.com/AliOmrani17/AP-GameProject)
-
-### Sugar Rush
-
-**Portrait arcade shooter · Game AI**
-
-Pilot a winged bottle of doogh through Persian kitchen and teahouse settings, dodging bouncing soda cans and sugar cubes. An experimental encounter director scores procedural enemy formations, budgets the threats created when enemies split, and forecasts trajectories to check for room to dodge.
-
-[View Sugar Rush on GitHub](https://github.com/Amirg03/Sugar-Rush) · [Read about the encounter director](https://github.com/Amirg03/Sugar-Rush#game-ai-procedural-encounters)
-
-### Berserk Survivors
-
-**Horde survival · Online co-op**
-
-A Berserk-inspired Advanced Programming project in which players survive waves of enemies solo or in real-time multiplayer. Character-specific weapons and upgrades shape each run, while earned coins fund permanent upgrades. The project also includes a leaderboard.
-
-[View Berserk Survivors on GitHub](https://github.com/sadrayef/Berserk-Survivors)
-
-### Project Eclipse · Planet Laminia
-
-**Co-op platformer · Science fiction**
-
-Two mercenaries descend into ruined laboratories on planet Laminia to recover a lost artifact. The Unity side-scroller pairs a melee fighter with a ranged shooter and combines procedural level chunks, environmental puzzles, and combat.
-
-[View Project Eclipse on GitHub](https://github.com/MohammadFarhadi/Project-Eclipse)
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/AliOmrani17/AP-GameProject"><img src="https://github.com/user-attachments/assets/a9b6487c-98b0-4479-ac88-a996404f2a99" alt="Ashenheim title screen against a moonlit castle" width="390"></a>
+<h3>Ashenheim</h3>
+<p><strong>Local co-op · Action-adventure</strong></p>
+<p>A Knight and an Archer solve environmental puzzles in Level 1, explore castle ruins, and face a boss. The shared camera splits when the two players move apart.</p>
+<p><a href="https://github.com/AliOmrani17/AP-GameProject">View on GitHub ↗</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Amirg03/Sugar-Rush"><img src="https://raw.githubusercontent.com/Amirg03/Sugar-Rush/main/docs/images/gameplay-kitchen.png" alt="Sugar Rush gameplay in an Iranian kitchen" width="110"></a>
+<a href="https://github.com/Amirg03/Sugar-Rush"><img src="https://raw.githubusercontent.com/Amirg03/Sugar-Rush/main/docs/images/gameplay-teahouse.png" alt="Sugar Rush gameplay in a Persian teahouse" width="110"></a>
+<h3>Sugar Rush</h3>
+<p><strong>Arcade shooter · Game AI</strong></p>
+<p>A winged bottle of doogh dodges bouncing cans and sugar cubes in a Persian kitchen and teahouse. An experimental encounter director scores wave patterns and forecasts room to dodge.</p>
+<p><a href="https://github.com/Amirg03/Sugar-Rush">View on GitHub ↗</a> · <a href="https://github.com/Amirg03/Sugar-Rush#game-ai-procedural-encounters">Game AI</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/sadrayef/Berserk-Survivors"><img src="https://raw.githubusercontent.com/sadrayef/Berserk-Survivors/main/screenshots/gameplay-1.png" alt="Berserk Survivors horde combat" width="390"></a>
+<h3>Berserk Survivors</h3>
+<p><strong>Horde survival · Online co-op</strong></p>
+<p>Survive enemy waves solo or with friends in a Berserk-inspired course project. Upgrade weapons during each run, spend earned coins on permanent boosts, and compete on the leaderboard.</p>
+<p><a href="https://github.com/sadrayef/Berserk-Survivors">View on GitHub ↗</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/MohammadFarhadi/Project-Eclipse"><img src="https://github.com/user-attachments/assets/2ae66c14-686e-4126-8ffe-141b2d137b49" alt="Project Eclipse gameplay on planet Laminia" width="390"></a>
+<h3>Project Eclipse · Planet Laminia</h3>
+<p><strong>Co-op platformer · Science fiction</strong></p>
+<p>A melee fighter and a ranged shooter descend into ruined labs to recover an artifact. This Unity side-scroller combines environmental puzzles, combat, and procedural level chunks.</p>
+<p><a href="https://github.com/MohammadFarhadi/Project-Eclipse">View on GitHub ↗</a></p>
+</td>
+</tr>
+</table>
