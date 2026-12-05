@@ -9,7 +9,7 @@ Explore games from the lab’s student community, from co-op adventures to exper
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/AliOmrani17/AP-GameProject"><img src="https://github.com/user-attachments/assets/a9b6487c-98b0-4479-ac88-a996404f2a99" alt="Ashenheim title screen against a moonlit castle" width="390"></a>
+<a href="https://github.com/AliOmrani17/AP-GameProject"><img src="https://github.com/user-attachments/assets/d91f8891-5fa4-4c0c-9d4b-fad157a2ec65" alt="Ashenheim Knight and Archer fighting enemies inside the castle" width="390"></a>
 <h3>Ashenheim</h3>
 <p><strong>Local co-op · Action-adventure</strong></p>
 <p>A Knight and an Archer solve environmental puzzles in Level 1, explore castle ruins, and face a boss. The shared camera splits when the two players move apart.</p>
