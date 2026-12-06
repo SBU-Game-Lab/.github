@@ -20,9 +20,9 @@ Explore games from the lab’s student community, from co-op adventures to exper
 <a href="https://github.com/Amirg03/Sugar-Rush"><img src="https://raw.githubusercontent.com/Amirg03/Sugar-Rush/main/docs/images/gameplay-teahouse.png" alt="Sugar Rush gameplay in a Persian teahouse" width="76"></a>
 <a href="https://github.com/Amirg03/Sugar-Rush"><img src="https://raw.githubusercontent.com/Amirg03/Sugar-Rush/main/docs/images/gameplay-yalda.webp" alt="Sugar Rush gameplay in a snowy Yalda Night setting" width="71"></a>
 <h3>Sugar Rush</h3>
-<p><strong>Arcade shooter · Game AI</strong></p>
-<p>A winged bottle of doogh dodges bouncing cans and sugar cubes in a Persian kitchen and teahouse. An experimental encounter director scores wave patterns and forecasts room to dodge.</p>
-<p><a href="https://github.com/Amirg03/Sugar-Rush">View on GitHub ↗</a> · <a href="https://github.com/Amirg03/Sugar-Rush#game-ai-procedural-encounters">Game AI</a></p>
+<p><strong>Arcade shooter</strong></p>
+<p>Dodge bouncing soda cans and sugar cubes in a portrait arcade shooter with winged drinks and a range of backgrounds inspired by Iranian culture. The screenshots show an Iranian kitchen, a Persian teahouse, and a snowy Yalda Night.</p>
+<p><a href="https://github.com/Amirg03/Sugar-Rush">View on GitHub ↗</a></p>
 </td>
 </tr>
 <tr>
