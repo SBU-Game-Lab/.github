@@ -41,4 +41,20 @@ Explore games from the lab’s student community, from co-op adventures to exper
 <p><a href="https://github.com/MohammadFarhadi/Project-Eclipse">View on GitHub ↗</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena"><img src="https://raw.githubusercontent.com/Amirg03/SBU-AI-GameJam-Procedural-Arena/main/docs/screenshots/SBU-gamejam.webp" alt="Procedural Arena zombie combat with the Cinderwake flamethrower" width="390"></a>
+<h3>Procedural Arena · SBU AI Game Jam</h3>
+<p><strong>Survival shooter · Game AI · PCG</strong></p>
+<p>Survive escalating zombie waves in a procedurally generated low-poly arena. The Unity project features habitat-aware terrain, object pooling, three zombie variants, character progression, and a collectible flamethrower.</p>
+<p><a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena">View on GitHub ↗</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/ArtinAzodifar/ApFinal"><img src="https://github.com/user-attachments/assets/64d88a3d-ef90-4e15-87b8-42141e8a0c51" alt="AP Final Project co-op platformer gameplay preview" width="390"></a>
+<h3>AP Final Project · 2D Co-op Platformer</h3>
+<p><strong>Local and networked co-op · Puzzle platformer</strong></p>
+<p>A swordsman and an archer work together to overcome puzzles, enemies, and a final boss. Developed by Artin Azodifar and Mehdi Afshari in Unity, with split-screen gameplay and LAN multiplayer.</p>
+<p><a href="https://github.com/ArtinAzodifar/ApFinal">View on GitHub ↗</a></p>
+</td>
+</tr>
 </table>
