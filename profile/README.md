@@ -27,7 +27,7 @@ Explore games from the lab’s student community, from co-op adventures to exper
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/sadrayef/Berserk-Survivors"><img src="https://raw.githubusercontent.com/sadrayef/Berserk-Survivors/main/screenshots/gameplay-1.png" alt="Berserk Survivors horde combat" width="390"></a>
+<a href="https://github.com/sadrayef/Berserk-Survivors"><img src="https://raw.githubusercontent.com/sadrayef/Berserk-Survivors/main/screenshots/gameplay-2.png" alt="Berserk Survivors horde combat" width="390"></a>
 <h3>Berserk Survivors</h3>
 <p><strong>Horde survival · Online co-op</strong></p>
 <p>Survive enemy waves solo or with friends in a Berserk-inspired course project. Upgrade weapons during each run, spend earned coins on permanent boosts, and compete on the leaderboard.</p>
