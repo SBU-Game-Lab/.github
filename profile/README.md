@@ -43,10 +43,10 @@ Explore games from the lab’s student community, from co-op adventures to exper
 </tr>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena"><img src="https://raw.githubusercontent.com/Amirg03/SBU-AI-GameJam-Procedural-Arena/main/docs/screenshots/SBU-gamejam.webp" alt="Procedural Arena zombie combat with the Cinderwake flamethrower" width="390"></a>
+<a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena"><img src="https://raw.githubusercontent.com/Amirg03/SBU-AI-GameJam-Procedural-Arena/main/docs/screenshots/arena-flamethrower.png" alt="Procedural Arena zombie combat with the Cinderwake flamethrower" width="390"></a>
 <h3>Procedural Arena · SBU AI Game Jam</h3>
 <p><strong>Survival shooter · Game AI · PCG</strong></p>
-<p>Survive escalating zombie waves in a procedurally generated low-poly arena. The Unity project features habitat-aware terrain, object pooling, three zombie variants, character progression, and a collectible flamethrower.</p>
+<p>Survive escalating zombie waves in a procedurally generated low-poly arena. The Unity project features habitat-aware terrain, object pooling, four zombie variants, character progression, and a collectible flamethrower.</p>
 <p><a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena">View on GitHub ↗</a></p>
 </td>
 <td width="50%" valign="top" align="center">
