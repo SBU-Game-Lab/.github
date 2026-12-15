@@ -50,7 +50,7 @@ Explore games from the lab’s student community, from co-op adventures to exper
 <p><a href="https://github.com/Amirg03/SBU-AI-GameJam-Procedural-Arena">View on GitHub ↗</a></p>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/ArtinAzodifar/ApFinal"><img src="https://github.com/user-attachments/assets/64d88a3d-ef90-4e15-87b8-42141e8a0c51" alt="AP Final Project co-op platformer gameplay preview" width="390"></a>
+<a href="https://github.com/ArtinAzodifar/ApFinal"><img src="https://sbu-game-lab.github.io/assets/images/blade-and-bow.png" alt="AP Final Project co-op platformer gameplay preview" width="390"></a>
 <h3>Blade &amp; Bow</h3>
 <p><strong>Local and networked co-op · Puzzle platformer</strong></p>
 <p>A swordsman and an archer work together to overcome puzzles, enemies, and a final boss. Developed by Artin Azodifar and Mehdi Afshari in Unity, with split-screen gameplay and LAN multiplayer.</p>
